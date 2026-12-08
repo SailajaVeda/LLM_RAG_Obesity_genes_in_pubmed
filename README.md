@@ -1,3 +1,4 @@
+# LLM_RAG_Obesity_genes_in_pubmed
 RAG pipeline -  example project 
 Obesity Gene Extractor (RAG Pipeline)
 
@@ -7,6 +8,19 @@ Search in NCBI PubMed for obesity and BMI gene-association studies, indexes abst
 
 This repo is an example pipeline that extracts genes associated with Obesity/BMI published in PubMed abstracts, embedding them locally into ChromaDB, extracting gene symbols with switchable HuggingFace/OpenAI LLMs, and exporting a structured CSV table that has PMID, title, sentences with gene names and list of genes per PMID.
 
+A Retrieval-Augmented Generation (RAG) system built with LangChain, ChromaDB, and OpenAI to extract gene-disease associations from PubMed literature.
+
+## Features
+- Fetches real-time biomedical literature via NCBI Entrez API
+- Embeds abstracts into ChromaDB vector database
+- Extracts structured gene target lists using LLMs
+
+## Setup & Run
+1. Clone the repository
+2. Install requirements: `pip install -r requirements.txt`
+3. Set environment variable: `export OPENAI_API_KEY="your-key"`
+4. Run `python src/vector_store.py` to build the index
+5. Run `python src/rag_chain.py` to extract genes
 
 ## Why RAG for This Task?
 
@@ -37,8 +51,7 @@ pip install "numpy<2" "torch==2.2.2" "transformers<4.48" "sentence-transformers<
 while testing locally—can choose between "huggingface" (free, runs locally on your machine with zero API credits)
 
  pip install "langchain-huggingface[full]"
-  [Note For MAC users: Local HuggingFace embeddings on Intel Macs (x86_64) are capped at torch==2.2.2 with numpy<2, whereas EMBEDDING_PROVIDER=openai avoids local PyTorch altogether once OPENAI_API_KEY and billing credits are configured.This  helps 
-
+  [Note For MAC users: Local HuggingFace embeddings on Intel Macs (x86_64) are capped at torch==2.2.2 with numpy<2, whereas EMBEDDING_PROVIDER=openai avoids local PyTorch altogether once OPENAI_API_KEY and billing credits are configured.
 pip install "numpy<2" "torch==2.2.2" "transformers<4.48" "sentence-transformers<3.4" "langchain-huggingface"
 ]
 
