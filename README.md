@@ -8,6 +8,19 @@ Search in NCBI PubMed for obesity and BMI gene-association studies, indexes abst
 
 This repo is an example pipeline that extracts genes associated with Obesity/BMI published in PubMed abstracts, embedding them locally into ChromaDB, extracting gene symbols with switchable HuggingFace/OpenAI LLMs, and exporting a structured CSV table that has PMID, title, sentences with gene names and list of genes per PMID.
 
+A Retrieval-Augmented Generation (RAG) system built with LangChain, ChromaDB, and OpenAI to extract gene-disease associations from PubMed literature.
+
+## Features
+- Fetches real-time biomedical literature via NCBI Entrez API
+- Embeds abstracts into ChromaDB vector database
+- Extracts structured gene target lists using LLMs
+
+## Setup & Run
+1. Clone the repository
+2. Install requirements: `pip install -r requirements.txt`
+3. Set environment variable: `export OPENAI_API_KEY="your-key"`
+4. Run `python src/vector_store.py` to build the index
+5. Run `python src/rag_chain.py` to extract genes
 
 ## Why RAG for This Task?
 
