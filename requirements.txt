@@ -1,0 +1,11 @@
+biopython
+langchain
+langchain-community
+langchain-openai
+chromadb
+python-dotenv
+numpy<2
+torch==2.2.2
+transformers<4.48
+sentence-transformers<3.4
+langchain-huggingface

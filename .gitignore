@@ -1,0 +1,23 @@
+# Virtual environment & secrets
+myenv/
+venv/
+.env
+
+# Jupyter & temporary/office files
+.ipynb_checkpoints/
+~$*
+*.tmp
+*.log
+
+# Python & macOS clutter
+__pycache__/
+*.pyc
+*.pyo
+.DS_Store
+
+# Vector store & generated outputs
+vector_db/
+data/*.csv
+!data/sample_obesity_genes.csv
+data/*.json
+data/*.txt
