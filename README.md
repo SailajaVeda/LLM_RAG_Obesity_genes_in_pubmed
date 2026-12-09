@@ -5,7 +5,7 @@ Obesity Gene Extractor (RAG Pipeline)
 A simple Retrieval-Augmented Generation (RAG) project in Python. 
 Code includes only  first 100  abstracts
 Search in NCBI PubMed for obesity and BMI gene-association studies, indexes abstract into a local ChromaDB vector store, and uses an LLM to extract candidate gene symbols grounded in the retrieved papers.
-
+Example output for the first 100 abstracts PMID, titles, gene names can be  found in  the data folder.
 This repo is an example pipeline that extracts genes associated with Obesity/BMI published in PubMed abstracts, embedding them locally into ChromaDB, extracting gene symbols with switchable HuggingFace/OpenAI LLMs, and exporting a structured CSV table that has PMID, title, sentences with gene names and list of genes per PMID.
 
 A Retrieval-Augmented Generation (RAG) system built with LangChain, ChromaDB, and OpenAI to extract gene-disease associations from PubMed literature.
