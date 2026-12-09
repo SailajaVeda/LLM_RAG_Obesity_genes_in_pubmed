@@ -18,6 +18,7 @@ __pycache__/
 # Vector store & generated outputs
 vector_db/
 data/*.csv
-!data/sample_obesity_genes.csv
+!data/obesity_genes_table.csv
+!data/testGenes_console.txt
+!data/pmids.txt
 data/*.json
-data/*.txt
