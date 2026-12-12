@@ -4,7 +4,7 @@ from embeddings import get_embeddings
 from fetch_pubmed import fetch_obesity_abstracts
 
 def build_vector_store(
-    max_results=50,
+    max_results=100,
     persist_directory="./vector_db",
     provider: str | None = None,
 ):
